@@ -44,16 +44,16 @@ Six team contests in about a year, and results that improved clearly as I went.
 
 | Contest | Team | Rank | Solved | Standing |
 |---|---|---|---|---|
-| **ICPC IUBAT Asia Dhaka Regional 2026 — Online Preliminary** (30 Oct 2026) | java_droppers | **16 / 1,212** (top 1.5%) | 3 | [View](standings/02-icpc-dhaka-preliminary-2026.png) |
-| **Inter University Programming Contest — MU CSE Fest 2026** | java_droppers | **16 / 111** (top 15%) | 3 | [View](standings/01-mu-cse-fest-2026.png) |
-| **ICPC IUBAT Asia Dhaka Regional 2026 — Onsite** (19 Dec 2026) | java_droppers | **34 / 276** (top 13%) | 4 | [View](standings/03-icpc-dhaka-regional-onsite-2026.png) |
-| SUST IUPC | straw_hats | 41 / 130 | 4 | [View](standings/06-sust-iupc.png) |
-| IUT IUPC | thada_mukhostho | 49 / 112 | 4 | [View](standings/05-iut-iupc.png) |
-| DUET IUPC | penalty_chara_win | 57 / 137 | 6 | [View](standings/04-duet-iupc.png) |
+| **ICPC IUBAT Asia Dhaka Regional 2026 — Online Preliminary** (30 Oct 2026) | java_droppers | **16 / 1,212** (top 1.5%) | 3 | [View](icpc-iupc-rankings/preli-16_out_of_2000.png) |
+| **Inter University Programming Contest — MU CSE Fest 2026** | java_droppers | **16 / 111** (top 15%) | 3 | [View](icpc-iupc-rankings/mu-16_out_of_111.png) |
+| **ICPC IUBAT Asia Dhaka Regional 2026 — Onsite** (19 Dec 2026) | java_droppers | **34 / 276** (top 13%) | 4 | [View](icpc-iupc-rankings/regional-34_out_of_270+.png) |
+| SUST IUPC | straw_hats | 41 / 130 | 4 | [View](icpc-iupc-rankings/sust-41_out_of_130.png) |
+| IUT IUPC | thada_mukhostho | 49 / 112 | 4 | [View](icpc-iupc-rankings/iut-49_out_of_112.png) |
+| DUET IUPC | penalty_chara_win | 57 / 137 | 6 | [View](icpc-iupc-rankings/duet-57_out_of_137.png) |
 
 **The trend:** my first three IUPCs finished 41st to 57th. My three most recent contests finished **16th, 16th and 34th**, against much larger fields.
 
-All scoreboards are in [`standings/`](standings/) and certificates are in [`certificates/`](certificates/).
+All scoreboards are in [`icpc-iupc-rankings/`](icpc-iupc-rankings/) and certificates are in [`iupc-icpc-certificate/`](iupc-icpc-certificate/).
 
 ---
 

@@ -64,17 +64,17 @@ I started competitive programming **about one year ago**. In that time I went fr
 ### ICPC Dhaka Regional 2026 — Online Preliminary
 Placed **16th among 1,212 teams**, solving three problems (A, D, E). This result took the team through to the onsite regional.
 
-![ICPC Dhaka Preliminary standings](standings/02-icpc-dhaka-preliminary-2026.png)
+![ICPC Dhaka Preliminary standings](icpc-iupc-rankings/preli-16_out_of_2000.png)
 
 ### MU CSE Fest 2026 — Inter University Programming Contest
 Placed **16th of 111 teams** with three problems solved (A, C, E) against teams from universities across the country. Team *java_droppers*: Abdullah Al Saim, Muaz Islam, Sifat Tahsin Azad.
 
-![MU CSE Fest 2026 standings](standings/01-mu-cse-fest-2026.png)
+![MU CSE Fest 2026 standings](icpc-iupc-rankings/mu-16_out_of_111.png)
 
 ### ICPC Dhaka Regional 2026 — Onsite
 Placed **34th of 276 teams**, solving four problems (A, E, G, I), each accepted on the very first submission.
 
-![ICPC Dhaka Regional onsite standings](standings/03-icpc-dhaka-regional-onsite-2026.png)
+![ICPC Dhaka Regional onsite standings](icpc-iupc-rankings/regional-34_out_of_270+.png)
 
 ### Earlier IUPCs
 My first three IUPCs gave me the contest experience that led to the results above: **SUST IUPC** (41st of 130, 4 solved), **IUT IUPC** (49th of 112, 4 solved), and **DUET IUPC** (57th of 137, 6 solved). Scoreboards: [SUST](standings/06-sust-iupc.png), [IUT](standings/05-iut-iupc.png), [DUET](standings/04-duet-iupc.png).
